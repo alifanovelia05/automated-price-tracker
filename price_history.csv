@@ -1,0 +1,4 @@
+product_id,variant,url,timestamp,price,currency,status
+LAPTOP-01,256,https://webscraper.io/test-sites/e-commerce/allinone/product/60,2026-12-17 04:34:01 UTC,315.99,USD,SUCCESS
+LAPTOP-01,1024,https://webscraper.io/test-sites/e-commerce/allinone/product/60,2026-12-17 04:34:08 UTC,,,VARIANT_UNAVAILABLE
+LAPTOP-02,512,https://webscraper.io/test-sites/e-commerce/allinone/product/61,2026-12-17 04:34:10 UTC,339,USD,SUCCESS

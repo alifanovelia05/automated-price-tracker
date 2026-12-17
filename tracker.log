@@ -1,0 +1,14 @@
+2026-12-17 11:03:31,268 [INFO] BOOK-01 -> SUCCESS (51.77 GBP)
+2026-12-17 11:03:35,072 [INFO] BOOK-02 -> SUCCESS (13.34 GBP)
+2026-12-17 11:03:36,582 [ERROR] Request failed for ttps://books.toscrape.com/catalogue/avatar-the-last-airbender-smoke-and-shadow-part-3-smoke-and-shadow-3_881/index.html: No connection adapters were found for 'ttps://books.toscrape.com/catalogue/avatar-the-last-airbender-smoke-and-shadow-part-3-smoke-and-shadow-3_881/index.html'
+2026-12-17 11:03:36,594 [INFO] BOOK-03 -> REQUEST_FAILED (- )
+2026-12-17 11:04:35,123 [INFO] BOOK-01 -> SUCCESS (51.77 GBP)
+2026-12-17 11:04:41,720 [INFO] BOOK-02 -> SUCCESS (13.34 GBP)
+2026-12-17 11:04:45,809 [INFO] BOOK-03 -> SUCCESS (28.09 GBP)
+2026-12-17 11:05:23,332 [INFO] BOOK-01 -> SUCCESS (51.77 GBP)
+2026-12-17 11:05:26,651 [INFO] BOOK-02 -> SUCCESS (13.34 GBP)
+2026-12-17 11:05:30,059 [INFO] BOOK-03 -> SUCCESS (28.09 GBP)
+2026-12-17 11:34:06,945 [INFO] LAPTOP-01 (variant=256) -> SUCCESS (315.99 USD)
+2026-12-17 11:34:08,709 [WARNING] Variant '1024' is unavailable/disabled on https://webscraper.io/test-sites/e-commerce/allinone/product/60
+2026-12-17 11:34:08,710 [INFO] LAPTOP-01 (variant=1024) -> VARIANT_UNAVAILABLE (- )
+2026-12-17 11:34:11,156 [INFO] LAPTOP-02 (variant=512) -> SUCCESS (339 USD)

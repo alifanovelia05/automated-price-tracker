@@ -1,0 +1,4 @@
+product_id, url, variant
+LAPTOP-01, https://webscraper.io/test-sites/e-commerce/allinone/product/60, 256
+LAPTOP-01, https://webscraper.io/test-sites/e-commerce/allinone/product/60, 1024
+LAPTOP-02, https://webscraper.io/test-sites/e-commerce/allinone/product/61, 512
