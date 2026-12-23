@@ -24,3 +24,7 @@
 2026-12-21 06:40:46,873 [WARNING] Variant '1024' is unavailable/disabled on https://webscraper.io/test-sites/e-commerce/allinone/product/60
 2026-12-21 06:40:46,873 [INFO] LAPTOP-01 (variant=1024) -> VARIANT_UNAVAILABLE (- )
 2026-12-21 06:40:48,617 [INFO] LAPTOP-02 (variant=512) -> SUCCESS (339 USD)
+2026-12-23 06:47:17,619 [INFO] LAPTOP-01 (variant=256) -> SUCCESS (315.99 USD)
+2026-12-23 06:47:19,229 [WARNING] Variant '1024' is unavailable/disabled on https://webscraper.io/test-sites/e-commerce/allinone/product/60
+2026-12-23 06:47:19,229 [INFO] LAPTOP-01 (variant=1024) -> VARIANT_UNAVAILABLE (- )
+2026-12-23 06:47:21,085 [INFO] LAPTOP-02 (variant=512) -> SUCCESS (339 USD)
