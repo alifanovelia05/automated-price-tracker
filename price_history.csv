@@ -20,3 +20,6 @@ LAPTOP-02,512,https://webscraper.io/test-sites/e-commerce/allinone/product/61,20
 LAPTOP-01,256,https://webscraper.io/test-sites/e-commerce/allinone/product/60,2026-12-28 07:36:50 UTC,315.99,USD,SUCCESS
 LAPTOP-01,1024,https://webscraper.io/test-sites/e-commerce/allinone/product/60,2026-12-28 07:36:53 UTC,,,VARIANT_UNAVAILABLE
 LAPTOP-02,512,https://webscraper.io/test-sites/e-commerce/allinone/product/61,2026-12-28 07:36:54 UTC,339,USD,SUCCESS
+LAPTOP-01,256,https://webscraper.io/test-sites/e-commerce/allinone/product/60,2026-12-30 07:30:15 UTC,315.99,USD,SUCCESS
+LAPTOP-01,1024,https://webscraper.io/test-sites/e-commerce/allinone/product/60,2026-12-30 07:30:18 UTC,,,VARIANT_UNAVAILABLE
+LAPTOP-02,512,https://webscraper.io/test-sites/e-commerce/allinone/product/61,2026-12-30 07:30:20 UTC,339,USD,SUCCESS
